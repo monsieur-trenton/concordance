@@ -4,6 +4,34 @@ Dated updates for sponsors and anyone following along, newest first. For current
 
 ---
 
+## Sponsor Update: December 15, 2026
+
+### From a cultural resource to a classroom activity
+
+The Media Center and the teacher-led Individual Learner Path (ILP) are coming together around one classroom question. How can learners engage with the same cultural work and get a next step that reflects what they actually demonstrated?
+
+#### One French task, two ways to engage with the artwork
+
+The first art activity I’m using to develop this approach pairs a Monet painting with a visible French description and artwork credit. Learners use the painting or its description to do the same interpretive work. The description gives them details they can draw on while leaving the interpretation to them.
+
+The offline materials have been reviewed. On the activity page, I still need to verify keyboard navigation, visible focus, reading order, and how a screen reader handles the French text and the artwork credit. Media permissions are checked for the specific use, and an alternative format must respect the same access rules as the activity itself.
+
+#### Teacher judgment and student choice
+
+I’m designing a classroom pilot in which students respond to a shared cultural task through their own learning paths. A student might identify a speaker’s position in discussion and leave the supporting detail out of a written response. Those performances show different things. The teacher reviews the work and decides what it supports, and the learner can choose what to explore next. Participation in the pilot is voluntary and separate from grades.
+
+In one rehearsal with fictional accounts, protected access stayed closed through an app interruption and a restart of the access check. It reopened after fresh verification and approval. Before opening enrollment, we still need to verify what happens after a restore, including whether a withdrawn student stays out and whether their linked records can be removed from recoverable copies.
+
+Public Media Center access and classroom pilot enrollment remain closed. Finishing a supported Media Center path comes before integrating it into the full redesign.
+
+Support helps cover infrastructure, accessibility testing, and the time it takes to verify how Concordance handles learners’ work. [Project roadmap](ROADMAP.md) · [GitHub Sponsors](https://github.com/sponsors/monsieur-trenton) · [Patreon](https://www.patreon.com/Concordance_Learn)
+
+Thank you for helping me build Concordance.
+
+John
+
+---
+
 ## Sponsor Update: November 21, 2026
 
 ### A more connected Concordance, with authentic culture at its heart

@@ -1,6 +1,6 @@
 # Roadmap
 
-Current-reference review: November 1, 2026. Delivery sequence and feature acceptance criteria updated November 13, 2026. Source milestones do not establish production availability.
+Current-reference review: November 1, 2026. Delivery sequence and feature acceptance criteria updated November 13, 2026. Media Center and classroom pilot status updated December 15, 2026. Source milestones do not establish production availability.
 
 This roadmap is the honest version of **what sponsorship funds**.
 
@@ -64,6 +64,10 @@ The accepted interaction-recording boundary is now complete. Current work moves 
 ### Media Center and authentic culture
 
 The Media Center is the next major platform direction. Its architecture is accepted. Media Center source implementation now extends beyond retained media-revision identity and bounded database authority into rights-policy, eligibility, availability, deliverability, and resolution-authority foundations. Source presence does not establish completed qualification, deployment, or production activation. No external provider is admitted through the supported path, and public authentic-media resolution and preview remain closed.
+
+As of December 15, activity development pairs a Monet painting with a visible French description and artwork credit so learners can engage in the same interpretive task through either format. Offline materials have been reviewed; activity-page keyboard navigation, visible focus, reading order, and screen-reader handling of the French text and artwork credit still need verification. Each format must respect the permissions and access rules for its specific use.
+
+A teacher-led ILP classroom pilot is being designed around shared cultural tasks, teacher review of what learners demonstrate, and learner choice about what to explore next. Participation is voluntary and separate from grades. One rehearsal with fictional accounts kept protected access closed through an app interruption and a restart of the access check, then reopened it after fresh verification and approval. Restore verification remains outstanding, including continued exclusion of withdrawn students and removal of their linked records from recoverable copies. Public Media Center access and classroom pilot enrollment remain closed. See the [December 15 update](UPDATES.md#sponsor-update-december-15-2026).
 
 The Media Center will treat authentic texts, audio, video, music, journalism, literature, visual art, photography, and other cultural artifacts as first-class resources rather than decorative enrichment. Authentic culture should not be reserved for advanced learners. A beginning learner can encounter an authentic resource when the task and linguistic demand surrounding it are appropriately scaffolded.
 
