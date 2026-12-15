@@ -20,7 +20,7 @@ Current-reference review: November 1, 2026. Source milestones do not establish p
 
 **[→ See what sponsorship funds](ROADMAP.md)**
 
-**[→ December 15 update: From a cultural resource to a classroom activity](UPDATES.md#sponsor-update-december-15-2026)**
+**[→ December 15 update: Connecting cultural resources with individual learning paths](UPDATES.md#sponsor-update-december-15-2026)**
 
 ---
 

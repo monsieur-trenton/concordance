@@ -6,25 +6,45 @@ Dated updates for sponsors and anyone following along, newest first. For current
 
 ## Sponsor Update: December 15, 2026
 
-### From a cultural resource to a classroom activity
+### Connecting cultural resources with individual learning paths
 
-The Media Center and the teacher-led Individual Learner Path (ILP) are coming together around one classroom question. How can learners engage with the same cultural work and get a next step that reflects what they actually demonstrated?
+Recent Concordance work connects two questions: how learners can engage meaningfully with an authentic cultural resource, and how the platform can make that experience accessible while respecting media permissions and student choices.
 
-#### One French task, two ways to engage with the artwork
+The Media Center and the teacher-led Individual Learner Path (ILP) are being developed together around that practical classroom use.
 
-The first art activity I’m using to develop this approach pairs a Monet painting with a visible French description and artwork credit. Learners use the painting or its description to do the same interpretive work. The description gives them details they can draw on while leaving the interpretation to them.
+#### One cultural work, a shared interpretive question
 
-The offline materials have been reviewed. On the activity page, I still need to verify keyboard navigation, visible focus, reading order, and how a screen reader handles the French text and the artwork credit. Media permissions are checked for the specific use, and an alternative format must respect the same access rules as the activity itself.
+The first art activity I’m using to develop this approach pairs a Monet painting with a visible French description and artwork credit. Learners can draw on the painting or its description to respond to a shared interpretive question. The description provides concrete details while leaving the interpretation to them.
 
-#### Teacher judgment and student choice
+This illustrates an educational principle behind the Media Center: authentic culture can be accessible to learners at different stages. The question, language demands, and available support shape the task.
 
-I’m designing a classroom pilot in which students respond to a shared cultural task through their own learning paths. A student might identify a speaker’s position in discussion and leave the supporting detail out of a written response. Those performances show different things. The teacher reviews the work and decides what it supports, and the learner can choose what to explore next. Participation in the pilot is voluntary and separate from grades.
+The offline materials have been reviewed. The activity page still needs verification of keyboard navigation, visible focus, reading order, and screen-reader handling of the French text and artwork credit.
 
-In one rehearsal with fictional accounts, protected access stayed closed through an app interruption and a restart of the access check. It reopened after fresh verification and approval. Before opening enrollment, we still need to verify what happens after a restore, including whether a withdrawn student stays out and whether their linked records can be removed from recoverable copies.
+#### Shared classroom work, individual next steps
 
-Public Media Center access and classroom pilot enrollment remain closed. Finishing a supported Media Center path comes before integrating it into the full redesign.
+The classroom pilot being designed would let students engage with a shared cultural task through their individual learning paths.
 
-Support helps cover infrastructure, accessibility testing, and the time it takes to verify how Concordance handles learners’ work. [Project roadmap](ROADMAP.md) · [GitHub Sponsors](https://github.com/sponsors/monsieur-trenton) · [Patreon](https://www.patreon.com/Concordance_Learn)
+A learner might identify a speaker’s position during discussion but omit the supporting detail in writing. The teacher needs to consider what each response demonstrates and what remains uncertain. That review can inform a useful next opportunity, while the learner retains choices about what to explore.
+
+The intended connection is practical: cultural material gives learners something meaningful to investigate, their responses provide work to review, and teacher judgment helps shape what follows. Participation in the pilot is voluntary and separate from grades.
+
+#### Engineering dependable access
+
+Behind those experiences, Media Center engineering must check permissions for the specific proposed use. An alternative format must respect the same access rules as the activity itself.
+
+Recent rehearsal work also examined protected access during an interruption. Using fictional accounts, access remained closed through an application interruption and a restart of the access check. It reopened after fresh verification and approval.
+
+That is a bounded result. Before opening enrollment, we still need to verify behavior after a restore, including whether a student’s withdrawal remains effective and whether their linked records can be removed from recoverable copies.
+
+#### What comes next
+
+The next work brings these educational and engineering requirements together: verify the activity’s accessibility, complete the outstanding recovery checks, and finish a supported Media Center path before integrating it into the full redesign.
+
+**Public Media Center access and classroom pilot enrollment remain closed.**
+
+Support helps cover infrastructure, accessibility testing, and the time needed to turn these foundations into dependable experiences for learners and teachers.
+
+[Project roadmap](ROADMAP.md) · [GitHub Sponsors](https://github.com/sponsors/monsieur-trenton) · [Patreon](https://www.patreon.com/Concordance_Learn)
 
 Thank you for helping me build Concordance.
 
