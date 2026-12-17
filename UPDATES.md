@@ -40,6 +40,8 @@ That is a bounded result. Before opening enrollment, we still need to verify beh
 
 The next work brings these educational and engineering requirements together: verify the activity’s accessibility, complete the outstanding recovery checks, and finish a supported Media Center path before integrating it into the full redesign.
 
+**December 16 follow-up.** In a fictional database-restore rehearsal, a learner who had withdrawn still could not reopen their work. A second learner recovered their draft and could see the feedback for each submission version after access was verified. This did not verify deletion from recoverable copies or protected Media delivery.
+
 **Public Media Center access and classroom pilot enrollment remain closed.**
 
 Support helps cover infrastructure, accessibility testing, and the time needed to turn these foundations into dependable experiences for learners and teachers.
