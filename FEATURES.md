@@ -167,8 +167,9 @@ Implementation does not imply universal public availability, complete pedagogica
 - an independent new-learner ILP being developed alongside the isolated redesign, plus learner-facing expansion of governed individual opportunities;
 - qualification of Media Center policy and authority foundations, followed by remaining provider-admission, selection, launch, delivery, and scaffolding work;
 - richer teacher-facing evidence and guidance experiences;
-- Linguistic Specialist authoring, onboarding, vocabulary sources, and feature-proposal workflows after redesign migration;
-- Operations Health Center capabilities after the Linguistic Specialist release;
+- a teacher-led pilot preview after the Media Center milestone, with real enrollment subject to its own approval;
+- Linguistic Specialist authoring, onboarding, vocabulary sources, and feature-proposal workflows deferred until after the first actual pilot;
+- Operations Health Center prototyping without a committed release order for the full dashboard;
 - later learner pilots for multilingual inquiry, visual grammar, purposeful conversation, and feedback leading to a second attempt;
 - governed research and validation infrastructure;
 - future ILR framework projection work; and

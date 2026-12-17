@@ -34,18 +34,15 @@ Downstream Experience Resolution is also implemented and accepted for the curren
 
 ## Approved delivery sequence
 
-This section defines the production sequence; the product directions below are topics, not a separate release order.
+The Media Center is the first priority. Complete and qualify a supported path while keeping public authentic-media access closed until its authorized release gate. The next milestone is the teacher-led pilot preview. A preview is not enrollment or a completed pilot; both remain subject to their own approval and readiness checks.
 
-1. complete and qualify a supported Media Center path while public authentic-media access remains closed until its authorized release gate;
-2. pass a bounded cleanup and integration gate that reconciles the delivered system with interface work already underway;
-3. complete and migrate the total product redesign, including branding and every retained public and authenticated page;
-4. deliver the Linguistic Specialist role, onboarding, content and vocabulary authoring, and feature-proposal workflow;
-5. deliver the Operations Health Center (OHC); and
-6. pilot new learner activities and refinements, including Meaning Across Languages, Contact Zone inquiries, visual grammar, purposeful conversation, and feedback leading to a second attempt.
+The total product redesign, including branding and every retained public and authenticated page, still needs a bounded cleanup and integration gate before production migration. Linguistic Specialist work and recruiting are deferred until after the first actual pilot. Operations Health Center prototyping can continue separately; no relative release order is set for the full dashboard.
+
+Later learner-activity pilots and refinements, including Meaning Across Languages, Contact Zone inquiries, visual grammar, purposeful conversation, and feedback leading to a second attempt, remain separate from the first teacher-led pilot.
 
 The isolated redesign and an independent new-learner ILP are already being developed alongside Media Center work. Their construction can continue within their approved scope; cleanup and integration precede production cutover. The redesign includes the Media Center and new-learner ILP pages where applicable. Migration must preserve educational authority, evidence behavior, learner state, privacy boundaries, and accepted LAOS contracts.
 
-Security, reliability, essential provider limits, and basic cost monitoring continue throughout. A concrete urgent operational issue can justify a separately scoped minimal intervention before the full OHC; it does not move the entire dashboard ahead of the Specialist. Design explorations do not require new interactive lessons to ship before the redesign can close.
+Security, reliability, essential provider limits, and basic cost monitoring continue throughout. A concrete urgent operational issue can justify a separately scoped minimal intervention before the full OHC. Design explorations do not require new interactive lessons to ship before the redesign can close.
 
 ---
 
@@ -87,13 +84,13 @@ Speaking is essential to communicative proficiency and cannot be inferred respon
 
 ### Linguistic Specialist workspace
 
-The first new capability after redesign migration is a workspace for qualified language and cultural specialists to author content, build vocabulary sources, adapt tasks, and review accuracy within an approved language or variety scope. Onboarding, source provenance, review history, and attribution should make that authority clear.
+After the first actual pilot, the plan is a workspace for qualified language and cultural specialists to author content, build vocabulary sources, adapt tasks, and review accuracy within an approved language or variety scope. Onboarding, source provenance, review history, and attribution should make that authority clear.
 
 Specialists can also describe a proposed feature and use an explicitly invoked AI operation to organize it into an editable Markdown handoff. Specialist correction precedes architectural review; the founder approves development after reviewing the resulting design. Implementation and linguistic validation follow through their governed workflows. The specialist role alone does not confer legal rights approval, access to learner records, or authority to create LAOS evidence or state.
 
 ### Operations Health Center
 
-The full OHC follows the Linguistic Specialist release. It should track provider usage, credits, failures and retries, per-user and total operating costs, and service health. Cost per useful completed task should include relevant speech and AI services. Budgets and reporting should support sustainable access without unnecessary exposure of learner content or behavioral surveillance; basic monitoring continues before the dashboard exists.
+OHC prototyping can continue separately from release planning. The full dashboard should track provider usage, credits, failures and retries, per-user and total operating costs, and service health. Cost per useful completed task should include relevant speech and AI services. Budgets and reporting should support sustainable access without unnecessary exposure of learner content or behavioral surveillance; basic monitoring continues before the dashboard exists.
 
 ---
 
