@@ -1,6 +1,6 @@
 # Sponsors
 
-Current-reference review: November 1, 2026. Planning sequence updated November 13, 2026. Source milestones do not establish production availability.
+Current-reference review: November 1, 2026. Planning sequence updated December 17, 2026. Source milestones do not establish production availability.
 
 Thank you to everyone supporting Concordance through [GitHub Sponsors](https://github.com/sponsors/monsieur-trenton) and [Patreon](https://www.patreon.com/Concordance_Learn).
 

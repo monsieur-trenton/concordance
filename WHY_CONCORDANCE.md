@@ -20,11 +20,22 @@ Concordance asks another question first:
 
 **What does the evidence actually tell us about this learner?**
 
-At the center of Concordance is LAOS, the Language Acquisition Operating System. Its purpose is to build an evidence-grounded understanding of what a learner has demonstrated before making recommendations about what might help next.
+LAOS — the Learner Assessment and Observation System — is Concordance’s language acquisition operating system. It is the protected, evidence-centered reasoning architecture beneath the platform. Its purpose is to build an evidence-grounded understanding of what a learner has demonstrated before making recommendations about what might help next.
 
 At a high level:
 
-**Evidence → Evidence Assertions → Learner State → Framework Interpretation → Recommendations → Individual Learning Opportunities**
+```text
+Communicative performance
+→ Learning observations
+→ Evidence assertions
+→ Canonical learner state
+→ Framework projections
+→ Recommendations
+→ Individual learning opportunities
+→ Bounded experience resolution
+```
+
+This is a conceptual overview of governed responsibilities. Learning observations and evidence assertions are distinct, framework projections interpret learner state, and recommendations remain advisory. Individual learning opportunities also preserve teacher-required work and learner choice. Eligibility, supporting artifacts, and other intermediate steps are omitted here; the diagram does not establish release availability or imply that every opportunity must pass through a framework projection.
 
 Those distinctions matter.
 
@@ -42,7 +53,7 @@ Their pace belongs to them, too.
 
 Concordance can recommend opportunities based on evidence, teachers can provide required direction, and learners can make choices based on their own interests and goals. Those sources of direction remain distinct.
 
-The system provides guidance without pretending there is one compulsory path everyone should follow.
+The system provides guidance without pretending there is one compulsory path everyone should follow. It should also recognize when independent exploration, another person's expertise, or a real conversation is more useful than another activity on the platform.
 
 ## Learning extends beyond Concordance
 
@@ -60,7 +71,7 @@ Artificial intelligence can supply bounded findings and draft practice material 
 
 It does not become the teacher.
 
-Nor does a model create educational truth merely by producing an analysis. Learner evidence, evidence assertions, learner state, and framework interpretations remain governed parts of Concordance rather than conclusions an external provider may write directly.
+Nor does a model create educational truth merely by producing an analysis. Learning observations, evidence assertions, learner state, and framework projections remain governed parts of Concordance rather than conclusions an external provider may write directly.
 
 Teachers possess knowledge that an algorithm may never see: classroom context, relationships, curriculum, individual circumstances, upcoming assessments, and professional judgment.
 
@@ -80,7 +91,9 @@ These frameworks offer useful perspectives on proficiency. They do not define th
 
 ## Language is inseparable from culture
 
-Learning a language means encountering the people and cultures that give it meaning.
+Learning a language means encountering the people and cultures that give it meaning. A useful task invites learners to understand or convey something for a purpose, with attention to the situation, audience, and intention. Grammar and vocabulary support that communication.
+
+Concordance's approach to translanguaging recognizes learners' multilingual repertoires as resources for understanding and expressing meaning across proficiency stages. Learners should be able to draw on the languages they know when appropriate to the task. The task's language and support conditions still matter when interpreting what a learner has demonstrated; the choice to use another language alone does not establish a proficiency conclusion.
 
 Concordance's long-term vision therefore goes beyond grammar exercises and generated conversations. We want language specialists to help keep the platform connected to how languages are actually lived and used.
 

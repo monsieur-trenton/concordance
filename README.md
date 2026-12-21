@@ -2,7 +2,7 @@
 
 # Concordance
 
-Current-reference review: November 1, 2026. Source milestones do not establish production availability.
+Current-reference review: November 1, 2026. Architectural terminology and educational purpose clarified December 21, 2026. Source milestones do not establish production availability.
 
 **The proficiency operating system for serious language learners and teachers.**
 
@@ -38,23 +38,36 @@ French is the first implementation. The current platform can support goals such 
 
 The goal is not to maximize time spent in an app or progress through a proprietary course. The goal is meaningful participation beyond the platform.
 
+> **Concordance helps you understand what you can do with a language, what evidence supports that understanding, and what you might meaningfully explore next.**
+
 ## Concordance and LAOS
 
-Concordance is the first application of **LAOS — the Language Acquisition Operating System**.
+**LAOS — the Learner Assessment and Observation System — is Concordance’s language acquisition operating system.**
 
-LAOS is the evidence-centered reasoning architecture beneath the platform. It provides a governed way to preserve and connect learner observations, evidence assertions, learner-state information, framework projections, recommendations, and individual learning opportunities without collapsing them into one opaque score. It separates observed learner performance from proficiency interpretation, framework mapping, recommendations, and downstream learning experiences. That makes it possible to preserve provenance, explain why guidance was produced, and improve the system without tying it permanently to one AI provider or one assessment framework. LAOS is not an automated certification authority: teachers retain professional judgment, learners retain agency and pace, and framework labels remain read-only projections rather than official credentials.
+Concordance is the first application of this protected architectural foundation, with French as its first language implementation.
 
-In practical terms, the system is designed around a one-way evidence pipeline:
+LAOS is the evidence-centered reasoning architecture beneath the platform. The Canonical Learner Model is its framework-independent learner modeling core. LAOS provides a governed way to preserve and connect learner observations, evidence assertions, learner-state information, framework projections, recommendations, and individual learning opportunities without collapsing them into one opaque score. It separates observed learner performance from proficiency interpretation, framework mapping, recommendations, and downstream learning experiences. That makes it possible to preserve provenance, explain why guidance was produced, and improve the system without tying it permanently to one AI provider or one assessment framework. LAOS is not an automated certification authority: teachers retain professional judgment, learners retain agency and pace, and framework labels remain read-only projections rather than official credentials.
+
+In practical terms, the system is designed around governed, forward-moving educational responsibilities:
 
 ```text
-Evidence → Evidence Assertions → Learner State → Framework Projection → Recommendation → Individual Learning Opportunities
+Communicative performance
+→ Learning observations
+→ Evidence assertions
+→ Canonical learner state
+→ Framework projections
+→ Recommendations
+→ Individual learning opportunities
+→ Bounded experience resolution
 ```
 
-French is the first implementation. The longer-term vision is a reusable foundation for evidence-based language acquisition across languages, programs, and assessment contexts.
+This is a conceptual overview of governed responsibilities. Learning observations and evidence assertions are distinct, framework projections interpret learner state, and recommendations remain advisory. Individual learning opportunities also preserve teacher-required work and learner choice. Eligibility, supporting artifacts, and other intermediate steps are omitted here; the diagram does not establish release availability or imply that every opportunity must pass through a framework projection.
+
+The longer-term vision is a reusable foundation for evidence-based language acquisition across languages, programs, and assessment contexts.
 
 ### From the Individual Learner Path to governed experiences
 
-The Individual Learner Path, or ILP, is now implemented and accepted through its intended architectural boundary. It can turn governed upstream educational intelligence into individual learning opportunities while preserving where those opportunities came from. A recommendation remains a recommendation, teacher-required work remains authoritative, and learner choice remains distinct from both. The ILP does not predict how quickly someone should learn or turn individualized learning into a compulsory machine-generated curriculum.
+The Individual Learner Path, or ILP, backend runtime is implemented and accepted through its intended architectural boundary. It can turn governed upstream educational intelligence into individual learning opportunities while preserving where those opportunities came from. A recommendation remains a recommendation, teacher-required work remains authoritative, and learner choice remains distinct from both. The ILP does not predict how quickly someone should learn or turn individualized learning into a compulsory machine-generated curriculum.
 
 The downstream Experience Resolution boundary is also implemented and accepted for the currently supported Concordance-native practice path. It resolves a verified opportunity into a specific, revision-bound experience without allowing delivery mechanics to rewrite the educational decision. This remains an architectural and backend milestone, not a claim that every contemplated activity or learner-facing experience is finished.
 
@@ -123,6 +136,8 @@ It is easier to open more of the system later than to recover ownership of code 
 6. **Cost discipline is part of access.** The platform should call external AI services only when they add meaningful pedagogical value.
 7. **Learner attention is earned.** Concordance should maximize meaningful participation in the target language, not dependence on the platform.
 8. **Learning extends beyond Concordance.** Time away from the application is not a learning failure. Learners should be able to return without penalty, bring new cultural interests into their next opportunities, and have their real-world experiences respected without treating self-report as proof of proficiency.
+
+Meaning, intention, audience, and cultural participation guide task design. Learners’ multilingual repertoires can support understanding and expression across proficiency stages; language choice alone does not establish proficiency. When evidence is insufficient, Concordance should acknowledge uncertainty and offer a meaningful way forward, including leaving the platform to participate in real-world language use.
 
 The same boundaries guide future recommendations: evidence informs what the system understands, while learner goals, learner choices, teacher guidance, and educational context shape what happens next. Individualized learning is not intended to mean a compulsory, machine-predicted route.
 

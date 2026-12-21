@@ -1,6 +1,6 @@
 # Roadmap
 
-Current-reference review: November 1, 2026. Delivery sequence and feature acceptance criteria updated November 13, 2026. Media Center and classroom pilot status updated December 16, 2026. Source milestones do not establish production availability.
+Current-reference review: November 1, 2026. Feature acceptance criteria updated November 13, 2026; delivery sequence updated December 17, 2026; architectural terminology clarified December 21, 2026. Media Center and classroom pilot status updated December 16, 2026. Source milestones do not establish production availability.
 
 This roadmap is the honest version of **what sponsorship funds**.
 
@@ -26,7 +26,7 @@ This work makes sponsorship go further and makes future school adoption more rea
 
 ## Architectural foundation, ILP, and experience resolution
 
-Concordance has implemented a substantial governed path from learner evidence to bounded learning experiences. The architecture separates evidence assertions, canonical learner state, framework projections, recommendations, the Individual Learner Path, and downstream experience resolution so that each layer has a limited responsibility. Historical educational and resolution decisions can be preserved and verified rather than silently recomputed according to whatever model, policy, or catalog happens to be current.
+Concordance has implemented a substantial governed path from learner evidence to bounded learning experiences. The architecture separates learning observations, evidence assertions, canonical learner state, framework projections, recommendations, the Individual Learner Path, and downstream experience resolution so that each layer has a limited responsibility. Historical educational and resolution decisions can be preserved and verified rather than silently recomputed according to whatever model, policy, or catalog happens to be current.
 
 The Recommendation Engine and Individual Learner Path runtimes are implemented and accepted through their intended boundaries. The ILP can construct governed individual learning opportunities while preserving recommendation rank and provenance, teacher authority, learner agency, and learner-owned pace. Its append-only interaction ledger records permitted learner actions without converting them into proficiency or motivation judgments.
 
