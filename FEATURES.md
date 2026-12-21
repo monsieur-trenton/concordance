@@ -1,6 +1,6 @@
 # Concordance Features — Language, Culture, and Evidence
 
-Current-reference review: November 1, 2026. Planning sequence updated November 13, 2026. Source milestones do not establish production availability.
+Current-reference review: November 1, 2026. Planning sequence updated December 17, 2026. Architectural terminology and educational purpose clarified December 21, 2026. Source milestones do not establish production availability.
 
 **[→ Preview the current Concordance site](https://concordancelearn.com/)**
 
@@ -86,7 +86,7 @@ AP and AAPPL tasks are preparation contexts within a broader communicative progr
 
 ### Authentic language and culture
 
-The Cultural Adventure Hub and related experiences place French in recognizable social and cultural contexts across multiple Francophone regions. The Translanguaging Hub supports advanced work with literary, regional, historical, and cultural material.
+The Cultural Adventure Hub and related experiences place French in recognizable social and cultural contexts across multiple Francophone regions. The Translanguaging Hub supports advanced work with literary, regional, historical, and cultural material. The broader educational direction recognizes learners' multilingual repertoires as resources for understanding and expressing meaning at different proficiency stages. Expanded multilingual inquiry remains a planned direction; the existing hub does not establish availability of those future experiences.
 
 The longer-term Media Center direction treats texts, audio, video, music, journalism, literature, visual art, photography, and other cultural artifacts as first-class resources. Authentic culture should not be reserved for advanced learners: educational demand belongs to the task and scaffold, not to an intrinsic level assigned to the resource.
 
@@ -122,17 +122,20 @@ Teacher and school workflows can support roster management, assignments, classro
 
 ## The governed educational foundation
 
-Concordance's protected reasoning architecture, LAOS, separates stages that many systems collapse into one opaque score:
+LAOS — the Learner Assessment and Observation System — is Concordance’s language acquisition operating system. This protected reasoning architecture separates educational responsibilities that many systems collapse into one opaque score:
 
 ```text
-Learner performance
-→ evidence assertions
-→ learner state
-→ framework interpretation
-→ recommendations
-→ individual learning opportunities
-→ bounded experience resolution
+Communicative performance
+→ Learning observations
+→ Evidence assertions
+→ Canonical learner state
+→ Framework projections
+→ Recommendations
+→ Individual learning opportunities
+→ Bounded experience resolution
 ```
+
+This is a conceptual overview of governed responsibilities. Learning observations and evidence assertions are distinct, framework projections interpret learner state, and recommendations remain advisory. Individual learning opportunities also preserve teacher-required work and learner choice. Eligibility, supporting artifacts, and other intermediate steps are omitted here; the diagram does not establish release availability or imply that every opportunity must pass through a framework projection.
 
 The Recommendation Engine and Individual Learner Path runtimes are implemented and accepted through their defined backend boundaries. Downstream Experience Resolution is implemented and accepted for the currently supported Concordance-native practice path. These are architectural and backend milestones, not claims that every planned learner-facing experience or delivery modality is complete.
 
@@ -141,7 +144,7 @@ The separation matters because:
 - an error is not automatically a deficiency;
 - completion is not automatically mastery;
 - lack of evidence is not evidence of inability;
-- a framework interpretation is not the learner's identity;
+- a framework projection is not the learner's identity;
 - a recommendation is not a command; and
 - learner choices do not silently become proficiency or motivation judgments.
 
