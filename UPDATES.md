@@ -4,6 +4,43 @@ Dated updates for sponsors and anyone following along, newest first. For current
 
 ---
 
+## Sponsor Update: December 31, 2026
+
+### From foundation to classroom: Concordance enters 2027
+
+This year, Concordance has moved from an architectural vision toward a coherent language-learning experience. Its purpose remains the same: to help learners understand what they can do with a language, what evidence supports that understanding, and what they might meaningfully explore next.
+
+French is our first implementation. Classroom learning, private tutoring, and independent study are all part of the vision. Exam preparation can benefit from the same foundation, but it does not define Concordance.
+
+#### What we built and tested
+
+- **Evidence and individual learning paths.** LAOS now has implemented, accepted backend boundaries for recommendations, the Individual Learner Path (ILP), and resolution into supported Concordance-native practice. That foundation keeps observations, evidence, proficiency interpretations, and learning opportunities distinct. CEFR and ACTFL projections are guidance, not certificates. External AI can assist within defined boundaries; it does not determine authoritative learner evidence or replace teacher judgment.
+- **A more dependable Progress view.** A correction to the serving API keeps practice summaries scoped to the signed-in learner and distinguishes an unmeasured level from a measured zero. The focused correction passed 79 tests, including 15 Progress tests. The corresponding end-to-end presentation still requires qualification.
+- **A redesigned public experience.** The new landing page and Quick Connect sign-in are live, with a compact desktop sign-in and full-page mobile sign-in. Password and one-time-code sign-in and Google sign-in have been checked. Further bilingual, accessibility, and sign-in refinements remain in review; the complete authenticated redesign has not shipped.
+- **Five original A2 French activities.** *Un week-end à Belle-Rive* is prepared as a closed-release text collection in the Médiathèque. Fictional learner rehearsals have exercised placement, Today, Reading Practice, and the collection. Its real admission remains closed.
+
+#### Culture, feedback, and the next step
+
+The Media Center is moving beyond the initial Monet interpretive prototype. A rights-cleared artwork candidate and a short, original French dialogue with synthetic speech have passed local phone- and desktop-width rendering/playback checks. The mixed-media path is not deployed; accessibility, rights and access enforcement, withdrawal, and recovery checks remain necessary. Authentic cultural resources are not assigned proficiency levels: the task and its scaffolding determine the language demands. Any synthetic content must be clearly identified, and speech quality still needs review.
+
+The intended teacher-led pilot connects shared activities to individual opportunities. Teachers review actual learner work, provide feedback tied to a specific submission, and can offer another attempt. Learners retain meaningful choices and their own pace. A separate independent learning path is being designed around communicative demonstrations, starting with the transition from A2 toward B1, with an emphasis on moving beyond isolated phrases toward connected, comprehensible communication, rather than exercise completion alone.
+
+#### Priorities for early 2027
+
+The first goal is a small, voluntary French pilot with the five original texts and teacher-led ILP, targeted for January only if the applicable privacy, retention, withdrawal, recovery, and release checks pass. Participation will be separate from grades. Enrollment is not yet open. The broader governed Media Center remains closed.
+
+Alongside this work, the full redesign and Operations Health Center prototype continue within their respective review boundaries. The latter has a prototype approach to measuring operating costs per active learner; it is not yet integrated into production. Service reliability and sustainable costs matter, without unnecessary learner monitoring. Broader specialist and multilingual development will follow the lessons learned from the French implementation, rather than competing with it now.
+
+Thank you for supporting a project that puts educational purpose, learner agency, teacher judgment, and responsible cultural stewardship first. Sponsorship helps sustain infrastructure, content development, accessibility, and the careful verification that makes this work possible.
+
+[Project roadmap](ROADMAP.md) · [GitHub Sponsors](https://github.com/sponsors/monsieur-trenton) · [Patreon](https://www.patreon.com/Concordance_Learn)
+
+Happy New Year,
+
+John
+
+---
+
 ## Sponsor Update: December 15, 2026
 
 ### Connecting cultural resources with individual learning paths
