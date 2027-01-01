@@ -1,6 +1,6 @@
 # Contributing & getting involved
 
-Thanks for your interest in Concordance Learn. The production application and protected LAOS evidence-reasoning architecture live in private repositories, so this public repository is not where the core application is built. It remains the public home for the mission, product direction, sponsorship model, documentation, and ways to participate.
+Thanks for your interest in Concordance, the language-learning application developed by Concordance Learn, LLC. The production application and protected LAOS evidence-reasoning architecture live in private repositories, so this public repository is not where the core application is built. It remains the public home for the mission, product direction, sponsorship model, documentation, and ways to participate.
 
 French is the first implementation, but Concordance is being built around a broader question: how can educational technology help people become more capable, confident, and independent participants in another language and culture while respecting evidence, learner agency, teacher judgment, privacy, and cultural stewardship?
 

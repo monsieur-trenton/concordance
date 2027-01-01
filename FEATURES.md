@@ -4,7 +4,7 @@ Current-reference review: November 1, 2026. Planning sequence updated December 1
 
 **[→ Preview the current Concordance site](https://concordancelearn.com/)**
 
-Concordance Learn is an evidence-informed language-learning platform for serious learners and teachers. Its purpose is to help people become more capable, confident, and independent participants in another language and culture—not simply to complete a course, accumulate points, or prepare for one examination.
+Concordance is an evidence-informed language-learning platform for serious learners and teachers, developed by Concordance Learn, LLC. Its purpose is to help people become more capable, confident, and independent participants in another language and culture—not simply to complete a course, accumulate points, or prepare for one examination.
 
 French is the first implementation. The current product therefore contains substantial French-learning and teacher-support experiences, including preparation contexts such as AP French Language and Culture and AAPPL. Those contexts are important applications of Concordance, but they do not define the platform's larger purpose.
 
