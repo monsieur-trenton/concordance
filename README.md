@@ -32,7 +32,7 @@ Most language-learning software measures completion, points, or streaks. Concord
 
 > **What evidence shows that this learner is becoming more capable in the language, and what should happen next?**
 
-Concordance Learn is an evidence-informed language-learning platform being built to help people become more capable, confident, and independent participants in another language and culture. It connects meaningful communication, authentic cultural material, understandable evidence, and carefully governed guidance while preserving learner choice and teacher judgment.
+Concordance is an evidence-informed language-learning platform developed by Concordance Learn, LLC. It is being built to help people become more capable, confident, and independent participants in another language and culture. It connects meaningful communication, authentic cultural material, understandable evidence, and carefully governed guidance while preserving learner choice and teacher judgment.
 
 French is the first implementation. The current platform can support goals such as AP French Language and Culture, AAPPL, and State Seals of Biliteracy, but assessment preparation is one application of the work—not the identity of the platform. Learners may also be studying for travel, professional or academic life, heritage connection, literature and media, relationships, or the lasting value of learning another language.
 
